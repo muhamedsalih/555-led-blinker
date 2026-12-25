@@ -8,17 +8,13 @@ An LED blinker using an NE555 in astable mode, simulated in LTspice with a PCB d
 - Blink rate: about 1.05 Hz
 - LED resistor: 300 Ω
 
-## Simulation
-![LTspice waveform](ltspice_waveform.png)
+![LTspice waveform](ltspice_waveform.png.png)
 
-## Schematic
-![Schematic](schematic.png)
+![Schematic](schematic.png.png)
 
-## PCB layout
-![PCB layout](pcb_layout.png)
+![PCB layout](pcb_layout.png.png)
 
-## 3D view
-![3D view](pcb_3d.png)
+![3D view](pcb_3d.png.png)
 
 ## What I learned
 - The capacitor charges and discharges between 1/3 and 2/3 of the supply.
